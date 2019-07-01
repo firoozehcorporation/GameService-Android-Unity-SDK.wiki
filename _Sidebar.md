@@ -1,0 +1,14 @@
+
+ * #### نصب گیم سرویس
+     * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی)
+     * [دسترسی به گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/دسترسی-به-گیم-سرویس)
+  * ####  [متد های گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-گیم-سرویس)
+
+ * #### تست و اجرا
+     * [بازی های تستی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/بازی-های-تستی)
+     * [موارد اضافه](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/موارد-اضافه)
+
+* #### [کتابخانه های استفاده شده](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/کتابخانه-های-استفاده-شده)
+
+
+    
