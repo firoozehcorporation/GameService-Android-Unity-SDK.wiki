@@ -1,5 +1,5 @@
 <p align="center">
-  <img  src="http://uupload.ir/files/3oi_logo_small.png">
+  <img width="300" height="300" src="http://uupload.ir/files/3oi_logo_small.png">
 
 <h1>
     <p align="center">
