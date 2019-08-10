@@ -4,6 +4,8 @@
      * [دسترسی به گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/دسترسی-به-گیم-سرویس)
   * ####  [متد های گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-گیم-سرویس)
 
+ * ####  [حساب کاربری](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/حساب-کاربری)
+
  * #### تست و اجرا
      * [بازی های تستی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/بازی-های-تستی)
      * [موارد اضافه](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/موارد-اضافه)
