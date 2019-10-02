@@ -9,7 +9,7 @@
 
  * #### (MultiPlayer)چند نفره 
     * #### سیستم بلادرنگ
-       * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/حساب-کاربری)
+       * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/RT-راه-اندازی)
        
 
     * #### سیستم نوبتی
