@@ -5,7 +5,9 @@
       * [حساب کاربری](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/حساب-کاربری)
 
  * ####  [متد های گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-گیم-سرویس)
- * #### (MultiPlayer) بازی های چند نفره 
+ * #### (MultiPlayer)چند نفره 
+    * #### سیستم نوبتی
+    * #### سیستم بلادرنگ
      
  * #### تست و اجرا
      * [بازی های تستی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/بازی-های-تستی)
