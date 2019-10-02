@@ -2,7 +2,7 @@
 * #### نصب گیم سرویس
   * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی)
   * [دسترسی به گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/دسترسی-به-گیم-سرویس)
-  *[حساب کاربری](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/حساب-کاربری)
+  * [حساب کاربری](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/حساب-کاربری)
 
 
  * ####  [متد های گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-گیم-سرویس)
