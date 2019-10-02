@@ -10,7 +10,7 @@
  * #### (MultiPlayer)چند نفره 
     * #### سیستم بلادرنگ
        * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/RT-راه-اندازی)
-       * [متد های بلادرنگ](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/RT-متد-های)
+       * [متد های بلادرنگ](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-بلادرنگ)
 
     * #### سیستم نوبتی
      
