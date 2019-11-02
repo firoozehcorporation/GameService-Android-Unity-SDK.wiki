@@ -14,7 +14,7 @@
 
     * #### سیستم نوبتی
        * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-نوبتی)
-       * [متد های نوبتی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-نوبتی)
+       * [متد های نوبتی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-نوبتی)
      
  * #### تست و اجرا
      * [بازی های تستی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/بازی-های-تستی)
