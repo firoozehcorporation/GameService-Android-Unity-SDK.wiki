@@ -1,16 +1,5 @@
 <p align="center">
-  <img width="300" height="300" src="http://uupload.ir/files/3oi_logo_small.png">
-
-<h1>
-    <p align="center">
-    <b>گیم سرویس</b>
-    </p>
-</h1>
-<h3>
-    <p align="center">
-       <b> بهترین و آسانترین خدمات آنلاین بازی </b>
-    </p>
-</h3>
+  <img  src="https://cdn.gamesservice.ir/public/github-unity-cover.jpg">
 
 
 <h4>
