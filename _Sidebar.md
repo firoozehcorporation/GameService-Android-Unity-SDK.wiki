@@ -16,6 +16,10 @@
        * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-نوبتی)
        * [متد های نوبتی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-نوبتی)
      
+    * #### سیستم چت
+       * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-چت)
+       * [متد های چت](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-چت)
+     
  * #### تست و اجرا
      * [بازی های تستی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/بازی-های-تستی)
      * [موارد اضافه](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/موارد-اضافه)
