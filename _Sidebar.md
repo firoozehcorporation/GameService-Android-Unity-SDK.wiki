@@ -8,11 +8,11 @@
  * ####  [متد های گیم سرویس](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-گیم-سرویس)
 
  * #### (MultiPlayer)چند نفره 
-    * #### سیستم بلادرنگ
+    * #### (RealTime) سیستم بلادرنگ
        * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-بلادرنگ)
        * [متد های بلادرنگ](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-بلادرنگ)
 
-    * #### سیستم نوبتی
+    * #### (TurnBased) سیستم نوبتی
        * [راه اندازی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/راه-اندازی-سیستم-نوبتی)
        * [متد های نوبتی](https://github.com/firoozehcorporation/GameService-Android-Unity-SDK/wiki/متد-های-نوبتی)
      
